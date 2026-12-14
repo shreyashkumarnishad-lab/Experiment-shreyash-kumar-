@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABES Engineering College ID Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* ID Card Outer Box */
+        .id-card {
+            width: 520px;
+            background: linear-gradient(to bottom, #ffffff 0%, #e1ebf5 100%);
+            border: 2px solid #7a1c1c;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Top Maroon Header */
+        .header {
+            background-color: #6b141a;
+            color: white;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-box {
+            width: 50px;
+            height: 50px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b141a;
+            font-weight: bold;
+            font-size: 11px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .logo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .college-title {
+            text-align: center;
+            flex: 1;
+            padding: 0 8px;
+        }
+
+        .college-title h1 {
+            margin: 0;
+            font-size: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .sub-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            margin-top: 2px;
+            color: #f2d7d5;
+        }
+
+        /* Address Strip */
+        .address-bar {
+            background-color: #e6eef8;
+            text-align: center;
+            font-size: 9.5px;
+            color: #1a252f;
+            padding: 4px;
+            border-bottom: 1px solid #b0c4de;
+            font-weight: bold;
+        }
+
+        /* Main Card Body */
+        .card-body {
+            display: flex;
+            padding: 15px;
+            justify-content: space-between;
+        }
+
+        .details {
+            width: 68%;
+            font-size: 13px;
+            color: #111;
+            line-height: 1.8;
+        }
+
+        .field-row {
+            display: flex;
+            align-items: baseline;
+        }
+
+        .label {
+            font-weight: bold;
+            white-space: nowrap;
+            margin-right: 6px;
+        }
+
+        .value {
+            border-bottom: 1px dotted #333;
+            flex: 1;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            color: #000066;
+            padding-left: 5px;
+        }
+
+        /* Right Side Photo & Signature */
+        .right-section {
+            width: 28%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .photo-box {
+            width: 105px;
+            height: 125px;
+            border: 1.5px solid #333;
+            background-color: #dcdcdc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #555;
+            overflow: hidden;
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Bottom Signatures inside Card */
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            padding: 5px 15px 10px 15px;
+            font-size: 11px;
+        }
+
+        .valid-note {
+            font-size: 9px;
+            color: #333;
+            margin-top: 3px;
+        }
+
+        /* Output Footer Below the Card */
+        .student-output-footer {
+            margin-top: 25px;
+            text-align: center;
+            background-color: #ffffff;
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            font-size: 16px;
+            color: #222;
+        }
+
+        .student-output-footer p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ID Card Design -->
+    <div class="id-card">
+        <div class="header">
+            <div class="logo-box">
+                <!-- Yahan ABES Logo ka link lagayein -->
+                <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/mzif1vnlsr4gsga9abym" alt="ABES">
+            </div>
+            <div class="college-title">
+                <h1>ABES Engineering College</h1>
+                <div class="sub-header">
+                    <span>(Autonomous College)</span>
+                    <span>(College Code - 032)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="address-bar">
+            19th KM Stone, NH-09, Ghaziabad - 201009, UP, India.<br>
+            Ph.: 0120-7135112, 9999889341, Fax : 0120-7135115, Email : info@abes.ac.in, Website : www.abes.ac.in
+        </div>
+
+        <div class="card-body">
+            <div class="details">
+                <div class="field-row">
+                    <span class="label">Session</span>
+                    <span class="value">2026-27</span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Admission Number</span>
+                    <span class="value">2026B15410162</span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Name</span>
+                    <span class="value">Shreyash Kumar</span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Father's Name</span>
+                    <span class="value">Mahesh Kumar</span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Course</span>
+                    <span class="value">B.Tech</span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Day Scholar/Hosteller</span>
+                    <span class="value"></span>
+                </div>
+                <div class="field-row">
+                    <span class="label">Issuing Date*</span>
+                    <span class="value">6/8/26</span>
+                </div>
+            </div>
+
+            <div class="right-section">
+                <div class="photo-box">
+                    <!-- Yahan apni Photo ka link lagayein -->
+                    <img src=" https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/ekyf228j3ylaj0vafoln" alt="Student Photo">
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer">
+            <div>
+                <strong>Sign. of Verifying Authority</strong>
+                <div class="valid-note">*Valid for max. 3 months from date of issuing</div>
+            </div>
+            <div>
+                <strong>Authorised Signatory</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Output ke niche Name aur Admission Number -->
+    <div class="student-output-footer">
+        <p><strong>Name:</strong> Shreyash Kumar</p>
+        <p><strong>Admission Number:</strong> 2026B15410162</p>
+    </div>
+
+</body>
+</html>
